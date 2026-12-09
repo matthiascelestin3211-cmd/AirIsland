@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/matthiascelestin3211-cmd/AirIsland/releases/latest/download/AirIsland.zip"><b>⬇︎ Download AirIsland</b></a>
+  <a href="https://github.com/matthiascelestin3211-cmd/AirIsland/releases/latest/download/AirIsland.dmg"><b>⬇︎ Download AirIsland</b></a>
   &nbsp;·&nbsp; macOS 14 Sonoma or later &nbsp;·&nbsp; Free &nbsp;·&nbsp; Updates itself
 </p>
 
@@ -91,10 +91,14 @@ Your **last 20 copies**: text, links, images and files. Click one to copy it aga
 
 ## Install
 
-1. **[Download AirIsland](https://github.com/matthiascelestin3211-cmd/AirIsland/releases/latest/download/AirIsland.zip)** and open the zip.
-2. Drag **AirIsland** into your **Applications** folder and open it.
+1. **[Download AirIsland](https://github.com/matthiascelestin3211-cmd/AirIsland/releases/latest/download/AirIsland.dmg)** and open it.
+2. In the window that opens, **drag AirIsland onto the Applications folder**, then open it from Applications.
 3. The first time, macOS says it can't check the app for malicious software (AirIsland isn't from the App Store). Click **Done**, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
 4. A short **setup assistant** shows you how the island works and asks for the permissions it needs.
+
+<p align="center">
+  <img src="docs/dmg.png" width="420" alt="The installer window: drag AirIsland onto Applications">
+</p>
 
 <p align="center">
   <img src="docs/setup-permissions.png" width="420" alt="Setup assistant: permissions">

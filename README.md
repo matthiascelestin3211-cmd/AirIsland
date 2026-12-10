@@ -7,7 +7,7 @@
 <p align="center">
   <b>A Dynamic Island for your Mac.</b><br>
   Hidden until you need it. Push your pointer to the top of the screen and it drops down<br>
-  with your music, timers, next meeting, Claude Code sessions, files and clipboard.
+  with your music, headphones, downloads, timers, next meeting, Claude Code sessions and clipboard.
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/hero.png" width="444" alt="The AirIsland card showing music, Claude Code sessions, a timer, a meeting, the file shelf and the clipboard">
+  <img src="docs/hero.png" width="444" alt="The AirIsland card showing music, AirPods battery, Claude Code sessions, a timer, a meeting and the clipboard">
 </p>
 
 ---
@@ -25,7 +25,7 @@
 
 AirIsland lives at the top center of your screen, out of sight. **Move your pointer to the top edge, in the middle**, and the island drops down showing everything that's going on. Move away and it disappears again. No window, nothing in your way.
 
-It also drops down **on its own** when something needs you: a timer just ended, a meeting is about to start, Claude needs your approval.
+It also drops down **on its own** when something needs you: a timer just ended, a meeting is about to start, Claude needs your approval, your headphones just connected.
 
 <p align="center">
   <img src="docs/setup-how-to-open.png" width="420" alt="Setup assistant page explaining how to open the island">
@@ -51,9 +51,9 @@ See **every Claude Code session at once**, in the Terminal, any editor or the Cl
 - The session's name, and the app it runs in
 - The one that needs you is always on top
 - **Click a session to jump right to it**
-- Tokens and cost of the current session, today's total, and your **real plan limits** (5-hour and weekly) with the exact reset time
+- Your **real plan limits** (5-hour and weekly) with the exact reset time, while a session is active
 
-The island drops down when Claude needs your approval or finishes. Connecting takes one click; your other Claude settings stay as they are.
+The island drops down the moment Claude needs your approval, asks you a question or finishes. Connecting takes one click; your other Claude settings stay as they are.
 
 <br clear="right">
 
@@ -71,14 +71,21 @@ Your current or next event from **Calendar**, with a one-click **Join** button f
 
 <br clear="right">
 
-### 📁 File shelf
-<img src="docs/drop.png" width="444" align="right" alt="Dropping files on the island">
+### 🎧 Headphones
+<img src="docs/headphones.png" width="444" align="right" alt="AirPods connected, with the battery of each earbud and the case">
 
-**Drag any file toward the top of the screen** and the island opens a drop zone. Park files there while you work, then:
+When your headphones connect, the island drops down with their **name and battery**:
 
-- **drag them out** into any app or folder,
-- **AirDrop** them in one click,
-- or double-click to open.
+- **AirPods and Beats**: each earbud and the case
+- **Most other Bluetooth headphones**: one level for the pair
+- A warning when the battery gets **low** (20% and 10%)
+
+<br clear="right">
+
+### ⬇️ Downloads & copies
+<img src="docs/downloads.png" width="444" align="right" alt="Downloads and a Finder copy with progress">
+
+Progress, speed and time left for **downloads from any browser** (Safari, Chrome, Firefox, Edge, Brave, Arc and more) and for **files Finder is copying**, including to USB drives. Click one to show it in Finder.
 
 <br clear="right">
 
@@ -112,7 +119,7 @@ AirIsland **updates itself**. It checks once a day and asks before installing; y
 
 ## Privacy
 
-Everything stays on your Mac. AirIsland has no account, no analytics and no servers; the only thing it fetches from the internet is the update check. Calendar and clipboard access are only used for the features that show them, and you can turn each feature off in Settings.
+Everything stays on your Mac. AirIsland has no account, no analytics and no servers; the only thing it fetches from the internet is the update check. Calendar, Bluetooth and clipboard access are only used for the features that show them, and you can turn each feature off in Settings.
 
 ## FAQ
 
